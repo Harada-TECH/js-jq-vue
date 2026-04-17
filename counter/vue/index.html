@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vue.js Counter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div id="app" class="card">
+    <h2>Vue.js 3</h2>
+    <!-- データを直接バインド -->
+    <div class="count">{{ count }}</div>
+    <!-- イベントをバインド -->
+    <button @click="increment">増加 (+1)</button>
+  </div>
+
+  <!-- Vue 3 CDN -->
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
